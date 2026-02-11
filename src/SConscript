@@ -1,0 +1,13 @@
+import nodusbuild
+
+nodusbuild.add_nodus_framework()
+nodusbuild.add_pythonboost()
+nodusbuild.add_app('jtag_rtl_flow', 1)
+env = nodusbuild.nodus_env()
+
+setup_alias = env.Command(target="setup.py", source="test.py", action=nodusbuild.setup_for_application)
+env.AlwaysBuild(setup_alias)
+
+test_alias = env.Command(target="test.passed", source="test.py", action=nodusbuild.unit_test)
+env.AlwaysBuild(test_alias)
+

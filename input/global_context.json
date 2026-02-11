@@ -1,0 +1,8 @@
+{
+  "i1687_client_mode": true,
+  "i1687_testmaster_mode": false,
+  "has_ijtag_reset": false,
+  "has_tms_on_wsc_bus": false,
+  "enable_ist_sw_ctrl": false
+}
+

@@ -1,0 +1,58 @@
+{
+    "_COMMENT": "Force_input template for BuildCollaterals step",
+    "_NOTE": "This template is used for collaterals generation (Phase 3)",
+    "_NOTE2": "Paths point to Phase 1 outputs (jtag_arch_planner) where planner generates IDB, JRD, and instruction maps",
+    
+    "DEBUG_LOG": "main.log",
+    "FLOW_STEP": "build_collaterals",
+    "INPUT_DB": "darvin",
+    "INPUT_GRAPH": "../../../../../run/darvin_graph/CreateGraph/graph",
+    "TOT": "../../../../../run",
+    "GLOBAL_INFO": "../../../../../input/global_context.json",
+    
+    "INSTRUCTION_MAP": "../../../../output-dir/jtag_arch_planner/instruction_map_merged.yaml",
+    
+    "NODUS_DEV": "../../../../../../../../../",
+    "NVTOOLS_ROOT": "/home/nvtools/latest",
+    
+    "COLLATERALS_DIR": "../../../../output-dir/jtag_collaterals",
+    "PLANNER_DIR": "../../../../output-dir/jtag_arch_planner",
+    
+    "TOP": "nv_top",
+    "GRAPH_TOP": "nv_top",
+    "TOP_CLUSTER": "nv_top",
+    
+    "input-db": "darvin",
+    "input-path": "../../../../../run/darvin_graph/CreateGraph/graph",
+    "tool_config": "../../../../../input/chip-config.json",
+    "chipConfig": "../../../../../input/chip-config.yaml",
+    
+    "PROJECT": "gp100",
+    "PHYSICAL_HIER_YAML": "../../../../output-dir/jtag_arch_planner/physical_hier.yaml",
+    "CHIP_TREE_AGNOSTIC": 1,
+    "CHIP_HIER_CONFIG": "../../../../../input/hierarchy.config",
+    "FUSE_CHIP_DEV_POINTER": "..",
+    
+    "COMPILED_CONNECTION_CLUSTER": [
+        "GMG_SMM",
+        "GMG_G0",
+        "GMG_DTPC_OTHER0",
+        "GMG_DTPC_OTHER2",
+        "nv_top",
+        "GMG_G0_OTHER0",
+        "GMG_DTPC",
+        "GMG_DTPC_OTHER3",
+        "GMG_S0",
+        "GMG_T0",
+        "GMG_DTPC_OTHER1"
+    ],
+    
+    "FROZEN_IDB": [
+        "../../../../output-dir/jtag_arch_planner/GMG_SMM.compiled.idb GMG_SMM_clstr ../../../../output-dir/jtag_arch_planner",
+        "../../../../output-dir/jtag_arch_planner/GMG_G0.compiled.idb GMG_G0_clstr ../../../../output-dir/jtag_arch_planner",
+        "../../../../output-dir/jtag_arch_planner/GMG_DTPC.compiled.idb GMG_DTPC_clstr ../../../../output-dir/jtag_arch_planner",
+        "../../../../output-dir/jtag_arch_planner/GMG_S0.compiled.idb GMG_S0_clstr ../../../../output-dir/jtag_arch_planner",
+        "../../../../output-dir/jtag_arch_planner/GMG_T0.compiled.idb GMG_T0_clstr ../../../../output-dir/jtag_arch_planner",
+        "../../../../output-dir/jtag_arch_planner/nv_top.compiled.idb nv_top ../../../../output-dir/jtag_arch_planner"
+    ]
+}

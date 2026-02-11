@@ -1,0 +1,74 @@
+{
+    "_COMMENT": "Force_input template for BuildNetwork, Logic_Builder, and Connections steps",
+    "_NOTE": "This template is used when Darvin DB is unavailable",
+    
+    "DEBUG_LOG": "main.log",
+    "FLOW_STEP": "build_network",
+    
+    "INPUT_CONFIG": "chip-config.yaml",
+    "INPUT_DB": "darvin",
+    "INPUT_GRAPH": "../../../../../run/darvin_graph/CreateGraph/graph",
+    "GLOBAL_INFO": "../../../../../input/global_context.json",
+    
+    "tool_config": "../../../../../input/chip-config.json",
+    "chipConfig": "../../../../../input/chip-config.yaml",
+    
+    "INSTRUCTION_MAP": "../../../../output-dir/jtag_arch_planner/instruction_map_merged.yml",
+    "TOPGUN_QUERY": "/home/ip/shared/inf/topgun/4.0/20240610_77031009/bin/topgun.pl",
+    
+    "PROJECT": "gp100",
+    "NODUS_DEV": "../../../../../../../../../",
+    "NVTOOLS_ROOT": "/home/nvtools/latest",
+    
+    "CONNECTIONS_DIR": "../../../../output-dir/jtag_network",
+    "PLANNER_DIR": "../../../../output-dir/jtag_arch_planner",
+    
+    "TOP": "nv_top",
+    "GRAPH_TOP": "nv_top",
+    "LINK_CLUSTER": "nv_top",
+    "CONNECTIONS_MODE": "topgun",
+    
+    "PHYSICAL_HIER_YAML": "../../../jtag_arch_planner/physical_hier.yaml",
+    "CHIP_HIER_CONFIG": "../../../../../input/hierarchy.config",
+    
+    "VLIBDIR": [
+        "/home/cad/depot/qa/pkgTool/genpads.t/maxwell/gm204hier/vlib/librarycells/gmlit2/cells",
+        "../../../../../../../vlib",
+        "/home/nvtools/latest/nvtools/rtl/vlib/ieee1500",
+        "/home/nvtools/latest/nvtools/rtl/vlib/SHA",
+        "/home/libs/common/std_cell/generic/25773214_11072024/vlib"
+    ],
+    
+    "VINCDIR": [
+        "../../../../../../../vlib",
+        "/home/nvtools/latest/nvtools/rtl/vlib/ieee1500"
+    ],
+    
+    "VIVA_PLUGINS_PATH": [
+        "/home/nvtools/latest/nvtools/viva_plugins/shared",
+        "/home/nvtools/latest/nvtools/viva_plugins/gpu"
+    ],
+    
+    "VIVA_DEFINES": [
+        "JTAGREG_CONFIG=chip-config.yaml",
+        "INPUT_CONFIG=chip-config.yaml"
+    ],
+    
+    "COMPILED_CONNECTION_CLUSTER": [
+        "GMG_SMM",
+        "GMG_G0",
+        "GMG_DTPC_OTHER0",
+        "GMG_DTPC_OTHER2",
+        "nv_top",
+        "GMG_G0_OTHER0",
+        "GMG_DTPC",
+        "GMG_DTPC_OTHER3",
+        "GMG_S0",
+        "GMG_T0",
+        "GMG_DTPC_OTHER1"
+    ],
+    
+    "input-db": "darvin",
+    "input-path": "../../../../../run/darvin_graph/CreateGraph/graph"
+}
+

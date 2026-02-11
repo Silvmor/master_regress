@@ -1,0 +1,31 @@
+{
+    "_COMMENT": "Minimal force_input_json template - fallback when Darvin API unavailable",
+    "_NOTE": "Darvin DB is the source of truth - this is a temporary workaround",
+    "DEBUG_LOG": "main.log",
+    "FLOW_STEP": "jtag_arch_planner",
+    "I1500_VIVA_EXE": "/home/nvtools/latest/nvtools/viva/viva",
+    "INPUT_CONFIG": "chip-config.json",
+    "INPUT_DB": "darvin",
+    "INPUT_GRAPH": "../../../../run/darvin_graph/CreateGraph/graph",
+    "INPUT_JSON_FILE": "../../../../input/force_input_jtag_rtl_flow.json",
+    "NODUS_DEV": "../../../../../../../",
+    "NVTOOLS_ROOT": "/home/nvtools/latest",
+    "PLANNER_DIR": "../../../../output-dir/jtag_arch_planner",
+    "JRTMAP_FILES": [
+        "../../../../input/jrtmap.yml"
+    ],
+    "PARTITIONING_INFO_DIRS": [
+        "../../../../input/."
+    ],
+    "PARTITIONING_INFO_FILES": [
+        "../../../../input/full.partitioning_info.yml"
+    ],
+    "TOT": "../../../../",
+    "PROJECT": "gp100",
+    "TOP": "nv_top",
+    "input-db": "darvin",
+    "input-path": "../../../../run/darvin_graph/CreateGraph/graph",
+    "chipConfig": "../../../../../input/chip-config.yaml",
+    "INSTRUCTION_MAP": "../../../../output-dir/jtag_arch_planner/instruction_map_merged.yaml",
+    "GLOBAL_INFO": "../../../../../input/global_context.json"
+}
